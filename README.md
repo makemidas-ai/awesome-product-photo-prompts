@@ -28,7 +28,7 @@ No reference image: the product is described in the prompt (all brands here are 
 
 ### White-background main image
 
-<img src="images/nano-banana-2-1-serum-main.webp" alt="An amber glass serum bottle with a black dropper labeled "LUMA SKIN, VITAMIN C SERUM" on a pure white background" width="360">
+<img src="images/nano-banana-2-1-serum-main.webp" alt="An amber glass serum bottle with a black dropper labeled &quot;LUMA SKIN, VITAMIN C SERUM&quot; on a pure white background" width="360">
 
 **Model:** Nano Banana 2.1 · **Aspect ratio:** 1:1 · [Try this prompt](https://makemidas.com/generate?kind=image&model=google%2Fgemini-nano-banana-2.1&prompt=Premium%20Amazon%20main%20image%3A%20a%20single%20amber%20glass%20serum%20bottle%20with%20a%20black%20dropper%20cap%2C%20front%20label%20reading%20exactly%20%22LUMA%20SKIN%22%20and%20below%20it%20%22VITAMIN%20C%20SERUM%22%2C%20standing%20upright%20on%20a%20pure%20white%20%23FFFFFF%20background%2C%20product%20fills%20about%2085%25%20of%20the%20frame%20height%2C%20centered%2C%20a%20soft%20natural%20contact%20shadow%20directly%20beneath.%20Crisp%20studio%20softbox%20light%2C%20true-to-life%20glass%20reflections%2C%20label%20sharp%20and%20perfectly%20readable.%20Only%20these%20words.%20No%20props%2C%20no%20extra%20bottles%2C%20no%20gradient%2C%20no%20border%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -38,7 +38,7 @@ Premium Amazon main image: a single amber glass serum bottle with a black droppe
 
 ### Lifestyle scene
 
-<img src="images/seedream-flash-hearth-mug.webp" alt="A hand reaching for a speckled stoneware mug stamped "HEARTH", full of steaming coffee on an oak counter by a sunny window" width="360">
+<img src="images/seedream-flash-hearth-mug.webp" alt="A hand reaching for a speckled stoneware mug stamped &quot;HEARTH&quot;, full of steaming coffee on an oak counter by a sunny window" width="360">
 
 **Model:** Seedream 5.0 Flash · **Aspect ratio:** 4:5 · [Try this prompt](https://makemidas.com/generate?kind=image&model=bytedance-seed%2Fseedream-5-0-flash&prompt=Lifestyle%20product%20photo%3A%20a%20matte%20speckled%20oatmeal%20stoneware%20mug%20with%20a%20small%20debossed%20word%20%22HEARTH%22%20near%20the%20base%2C%20filled%20with%20black%20coffee%20with%20light%20steam%2C%20on%20a%20pale%20oak%20kitchen%20counter%20by%20a%20window%20in%20early%20morning.%20An%20adult%20hand%20reaches%20in%20from%20the%20right%20and%20lightly%20touches%20the%20handle%2C%20natural%20fingers.%20Soft%20side%20daylight%2C%20warm%20neutral%20palette%2C%20the%20mug%20sharp%20in%20the%20foreground%2C%20the%20kitchen%20softly%20blurred.%20Only%20the%20word%20HEARTH%2C%20no%20other%20text%2C%20no%20extra%20mugs%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -48,7 +48,7 @@ Lifestyle product photo: a matte speckled oatmeal stoneware mug with a small deb
 
 ### Flat lay
 
-<img src="images/seedream-flash-sunscreen-flatlay.webp" alt="A top-down flat lay of a "SOLA SPF 50" sunscreen tube with tortoiseshell sunglasses, a straw hat, seashells and a striped towel on sand-colored linen" width="360">
+<img src="images/seedream-flash-sunscreen-flatlay.webp" alt="A top-down flat lay of a &quot;SOLA SPF 50&quot; sunscreen tube with tortoiseshell sunglasses, a straw hat, seashells and a striped towel on sand-colored linen" width="360">
 
 **Model:** Seedream 5.0 Flash · **Aspect ratio:** 4:5 · [Try this prompt](https://makemidas.com/generate?kind=image&model=bytedance-seed%2Fseedream-5-0-flash&prompt=Top-down%20flat%20lay%20on%20warm%20sand-colored%20linen%3A%20a%20white%20squeeze%20tube%20of%20sunscreen%20labeled%20exactly%20%22SOLA%20SPF%2050%22%2C%20round%20tortoiseshell%20sunglasses%2C%20a%20small%20woven%20straw%20hat%20brim%20at%20the%20corner%2C%20two%20seashells%20and%20a%20folded%20striped%20towel%2C%20spaced%20loosely%20with%20clean%20gaps%2C%20the%20tube%20as%20the%20clear%20hero%20in%20the%20center.%20Bright%20midday%20sun%20with%20crisp%20short%20shadows%2C%20summer%20e-commerce%20bundle%20photo.%20Label%20readable%2C%20only%20these%20words%2C%20nothing%20overlapping%20the%20tube%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -58,7 +58,7 @@ Top-down flat lay on warm sand-colored linen: a white squeeze tube of sunscreen 
 
 ### Feature callouts
 
-<img src="images/gpt-image-2-6-flare-earbuds-features.webp" alt="An open white earbuds case on light gray with callouts reading "40H BATTERY", "IPX5 WATERPROOF" and "1-TAP PAIRING"" width="360">
+<img src="images/gpt-image-2-6-flare-earbuds-features.webp" alt="An open white earbuds case on light gray with callouts reading &quot;40H BATTERY&quot;, &quot;IPX5 WATERPROOF&quot; and &quot;1-TAP PAIRING&quot;" width="360">
 
 **Model:** GPT Image 2.6 Flare · **Aspect ratio:** 1:1 · [Try this prompt](https://makemidas.com/generate?kind=image&model=openai%2Fgpt-image-2.6-flare&prompt=Clean%20Amazon%20feature%20image%3A%20a%20glossy%20white%20wireless%20earbuds%20charging%20case%2C%20lid%20open%20with%20both%20earbuds%20inside%2C%20angled%20three-quarter%20view%20on%20a%20very%20light%20gray%20background%2C%20left%20of%20center.%20Three%20thin%20dark%20gray%20callout%20lines%20from%20the%20product%20to%20short%20labels%20on%20the%20right%2C%20in%20a%20clean%20sans-serif%2C%20exactly%3A%20%2240H%20BATTERY%22%2C%20%22IPX5%20WATERPROOF%22%2C%20%221-TAP%20PAIRING%22.%20Small%20minimal%20line%20icons%20next%20to%20each%20label.%20Even%20studio%20light%2C%20sharp%20edges.%20Only%20these%20three%20labels%2C%20no%20logo%2C%20no%20other%20text%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -68,7 +68,7 @@ Clean Amazon feature image: a glossy white wireless earbuds charging case, lid o
 
 ### Promo ad with a headline
 
-<img src="images/gpt-image-2-6-sunburst-cold-brew-promo.webp" alt="A navy "NORTH BREW" cold brew can on crushed ice against burnt orange, under the headline "BUY 2 GET 1 FREE"" width="360">
+<img src="images/gpt-image-2-6-sunburst-cold-brew-promo.webp" alt="A navy &quot;NORTH BREW&quot; cold brew can on crushed ice against burnt orange, under the headline &quot;BUY 2 GET 1 FREE&quot;" width="360">
 
 **Model:** GPT Image 2.6 Sunburst · **Aspect ratio:** 4:5 · [Try this prompt](https://makemidas.com/generate?kind=image&model=openai%2Fgpt-image-2.6-sunburst&prompt=Social%20feed%20promo%20ad%3A%20a%20tall%20matte%20navy%20can%20of%20cold%20brew%20coffee%20labeled%20%22NORTH%20BREW%22%20with%20%22COLD%20BREW%22%20beneath%2C%20condensation%20droplets%2C%20standing%20on%20crushed%20ice%20against%20a%20bold%20burnt-orange%20background%20with%20a%20soft%20shadow.%20Large%20bold%20headline%20at%20the%20top%20reading%20exactly%20%22BUY%202%20GET%201%20FREE%22%2C%20a%20small%20line%20at%20the%20bottom%20reading%20exactly%20%22This%20weekend%20only%22.%20Punchy%2C%20high-contrast%2C%20appetizing%2C%20clean%20layout%20with%20room%20around%20the%20text.%20Only%20these%20words%2C%20no%20extra%20cans%2C%20no%20logos%20of%20real%20brands%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -78,7 +78,7 @@ Social feed promo ad: a tall matte navy can of cold brew coffee labeled "NORTH B
 
 ### Jewelry close-up
 
-<img src="images/nano-banana-2-1-gold-huggie-v2.webp" alt="A close-up of a chunky gold huggie hoop earring on a woman's ear in warm window light" width="360">
+<img src="images/nano-banana-2-1-gold-huggie-v2.webp" alt="A close-up of a chunky gold huggie hoop earring on a woman&#x27;s ear in warm window light" width="360">
 
 **Model:** Nano Banana 2.1 · **Aspect ratio:** 4:5 · [Try this prompt](https://makemidas.com/generate?kind=image&model=google%2Fgemini-nano-banana-2.1&prompt=Jewelry%20e-commerce%20detail%20photo%3A%20a%20close%20crop%20of%20a%20young%20woman%27s%20ear%20and%20jawline%20in%20her%20early%20twenties%2C%20profile%20view%2C%20wearing%20small%20chunky%20polished%20gold%20huggie%20hoop%20earrings%2C%20the%20earring%20is%20the%20main%20subject%20in%20sharp%20focus%2C%20glossy%20dark%20hair%20tucked%20neatly%20behind%20the%20ear.%20Fair%2C%20even%2C%20clear%20and%20smooth%20skin%20with%20a%20soft%20healthy%20glow%2C%20no%20redness%2C%20no%20blemishes.%20Warm%20late-afternoon%20window%20light%2C%20soft%20cream%20background%2C%20shallow%20depth%20of%20field.%20Natural%20ear%20anatomy%2C%20one%20earring%20visible%2C%20no%20text%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -88,7 +88,7 @@ Jewelry e-commerce detail photo: a close crop of a young woman's ear and jawline
 
 ### UGC-style selfie
 
-<img src="images/flux-3-1-image-ugc-lotion.webp" alt="A smiling woman taking a bathroom selfie while holding an "OAT & HONEY" body lotion bottle by her cheek" width="360">
+<img src="images/flux-3-1-image-ugc-lotion.webp" alt="A smiling woman taking a bathroom selfie while holding an &quot;OAT &amp; HONEY&quot; body lotion bottle by her cheek" width="360">
 
 **Model:** FLUX 3.1 Image · **Aspect ratio:** 9:16 · [Try this prompt](https://makemidas.com/generate?kind=image&model=black-forest-labs%2Fflux-3-1-image&prompt=Casual%20UGC%20selfie%20still%20for%20a%20social%20ad%3A%20a%20fresh-faced%20young%20Latina%20woman%20around%20twenty-two%20with%20long%20loose%20honey-brown%20waves%2C%20wearing%20a%20soft%20blush-pink%20lounge%20tee%2C%20takes%20a%20front-camera%20phone%20selfie%20in%20a%20bright%2C%20tidy%20white%20bathroom%2C%20holding%20a%20white%20pump%20bottle%20of%20body%20lotion%20labeled%20%22OAT%20%26%20HONEY%22%20beside%20her%20cheek%2C%20label%20facing%20the%20camera%2C%20relaxed%20genuine%20smile.%20Fair%2C%20even%2C%20light%20skin%20tone%20with%20no%20redness%20and%20no%20blush%20on%20the%20cheeks%2C%20clear%2C%20smooth%2C%20luminous%20skin%2C%20bare-faced%20and%20fresh%2C%20bright%20eyes.%20Phone-camera%20wide-angle%20look%2C%20bright%20soft%20neutral%20daylight%2C%20photorealistic.%20Label%20readable%2C%20only%20these%20words%2C%20natural%20hands%20with%20five%20fingers%2C%20no%20phone%20visible%20in%20frame%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -98,7 +98,7 @@ Casual UGC selfie still for a social ad: a fresh-faced young Latina woman around
 
 ### Holiday gift shot
 
-<img src="images/qwen-image-3-holiday-candle.webp" alt="An "EMBER & PINE" jar candle in an open green gift box with a red ribbon and a "HOLIDAY EDITION" tag, golden lights behind" width="360">
+<img src="images/qwen-image-3-holiday-candle.webp" alt="An &quot;EMBER &amp; PINE&quot; jar candle in an open green gift box with a red ribbon and a &quot;HOLIDAY EDITION&quot; tag, golden lights behind" width="360">
 
 **Model:** Qwen Image 3.0 · **Aspect ratio:** 1:1 · [Try this prompt](https://makemidas.com/generate?kind=image&model=alibaba%2Fqwen-image-3.0&prompt=Holiday%20gift%20product%20photo%3A%20a%20glass%20jar%20candle%20with%20a%20cream%20wax%20top%20and%20a%20small%20kraft%20label%20reading%20exactly%20%22EMBER%20%26%20PINE%22%2C%20sitting%20in%20an%20open%20dark%20green%20gift%20box%20with%20a%20red%20satin%20ribbon%2C%20a%20small%20paper%20tag%20beside%20it%20reading%20exactly%20%22HOLIDAY%20EDITION%22.%20Warm%20golden%20bokeh%20lights%20and%20pine%20sprigs%20in%20the%20background%2C%20cozy%20evening%20light%2C%20a%20soft%20candle%20glow.%20Only%20these%20words%2C%20no%20other%20text%2C%20no%20watermark.&utm_source=github&utm_medium=readme&utm_campaign=awesome-product-photo-prompts)
 
@@ -148,7 +148,7 @@ In-use photo: a hand in a cream knit sleeve holds the tumbler at chest height on
 
 ### Detail close-up (references: product photo, hero)
 
-<img src="images/nano-banana-2-1-tumbler-detail.webp" alt="Close-up of the tumbler's white lid with drops of condensation, the wooden base band soft behind it" width="300">
+<img src="images/nano-banana-2-1-tumbler-detail.webp" alt="Close-up of the tumbler&#x27;s white lid with drops of condensation, the wooden base band soft behind it" width="300">
 
 ```text
 Close-up detail photo: the lid and the top of the sage body, and in a soft second plane the wooden base band, a few droplets of condensation on the lid, shallow depth of field. Image 1 is the exact product: keep its tapered shape and proportions, the matte sage green body, the white lid with its sip hole, and the light wooden base band exactly; add no logo or text. Image 2 sets the light, palette and surfaces only; take nothing else from it. Soft daylight from a large window on the left, pale oak and warm off-white linen, muted sage and cream accents, 50mm lens at f/4, calm, clean and premium.
